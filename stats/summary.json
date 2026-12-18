@@ -1,94 +1,94 @@
 {
-  "generated_at": "2026-12-17T10:00:16.541688Z",
-  "total_indicators": 1105038,
-  "total_feeds": 368,
+  "generated_at": "2026-12-18T10:00:16.600555Z",
+  "total_indicators": 1110226,
+  "total_feeds": 369,
   "confidence": {
-    "average": 83.0,
+    "average": 82.99,
     "min": 75,
     "max": 100
   },
   "top_targeted_ports": [
     {
       "port": 443,
-      "count": 489991
+      "count": 491134
     },
     {
       "port": 22,
-      "count": 46832
+      "count": 46923
     },
     {
       "port": 80,
-      "count": 38029
+      "count": 38238
     },
     {
       "port": 5351,
-      "count": 30259
+      "count": 30265
     },
     {
       "port": 8443,
-      "count": 24069
+      "count": 24108
     },
     {
       "port": 1900,
-      "count": 22539
+      "count": 22543
     },
     {
       "port": 7788,
-      "count": 21874
+      "count": 21876
     },
     {
       "port": 5900,
-      "count": 20584
+      "count": 20616
     },
     {
       "port": 3478,
-      "count": 17514
+      "count": 17528
     },
     {
       "port": 8080,
-      "count": 15324
+      "count": 15401
     }
   ],
   "top_countries": [
     {
       "country": "US",
-      "count": 360321
+      "count": 362386
     },
     {
       "country": "BR",
-      "count": 259149
+      "count": 259180
     },
     {
       "country": "GB",
-      "count": 77200
+      "count": 77557
     },
     {
       "country": "DE",
-      "count": 58802
+      "count": 59254
     },
     {
       "country": "FR",
-      "count": 32956
+      "count": 33100
     },
     {
       "country": "NL",
-      "count": 31756
+      "count": 31898
     },
     {
       "country": "CN",
-      "count": 20857
+      "count": 21044
     },
     {
       "country": "CA",
-      "count": 17163
+      "count": 17268
     },
     {
       "country": "SG",
-      "count": 12696
+      "count": 12744
     },
     {
       "country": "RU",
-      "count": 12175
+      "count": 12192
     }
   ],
   "top_asns": [
@@ -102,7 +102,7 @@
     },
     {
       "asn": "Cyberzone S.A.",
-      "count": 11441
+      "count": 11650
     },
     {
       "asn": "Fast Servers (Pty) Ltd",
@@ -110,7 +110,7 @@
     },
     {
       "asn": "Datacamp Limited",
-      "count": 9177
+      "count": 9316
     },
     {
       "asn": "Limestone Networks, Inc.",
@@ -122,11 +122,11 @@
     },
     {
       "asn": "Tencent Building, Kejizhongyi Avenue",
-      "count": 7052
+      "count": 7113
     },
     {
       "asn": "Amazon.com, Inc.",
-      "count": 6390
+      "count": 6411
     },
     {
       "asn": "Global Transit Systems LLC",
@@ -136,27 +136,27 @@
   "top_activity_types": [
     {
       "label": "https-scanning",
-      "count": 489991
+      "count": 491134
     },
     {
       "label": "reconnaissance",
-      "count": 451180
+      "count": 454415
     },
     {
       "label": "vnc-scanning",
-      "count": 118904
+      "count": 119639
     },
     {
       "label": "ssh-brute-force",
-      "count": 46832
+      "count": 46923
     },
     {
       "label": "database-scanning",
-      "count": 7182
+      "count": 7239
     },
     {
       "label": "adb-exploitation",
-      "count": 1382
+      "count": 1394
     }
   ]
 }
