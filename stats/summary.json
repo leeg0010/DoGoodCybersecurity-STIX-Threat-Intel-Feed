@@ -1,94 +1,94 @@
 {
-  "generated_at": "2026-12-25T10:00:16.750975Z",
-  "total_indicators": 1144554,
-  "total_feeds": 376,
+  "generated_at": "2026-12-26T10:00:17.428686Z",
+  "total_indicators": 1149902,
+  "total_feeds": 377,
   "confidence": {
-    "average": 82.9,
+    "average": 82.88,
     "min": 75,
     "max": 100
   },
   "top_targeted_ports": [
     {
       "port": 443,
-      "count": 498636
+      "count": 499656
     },
     {
       "port": 22,
-      "count": 47569
+      "count": 47651
     },
     {
       "port": 80,
-      "count": 39573
+      "count": 39750
     },
     {
       "port": 5351,
-      "count": 30312
+      "count": 30318
     },
     {
       "port": 8443,
-      "count": 24458
+      "count": 24497
     },
     {
       "port": 1900,
-      "count": 22561
+      "count": 22565
     },
     {
       "port": 7788,
-      "count": 21884
+      "count": 21885
     },
     {
       "port": 5900,
-      "count": 20853
+      "count": 20873
     },
     {
       "port": 3478,
-      "count": 17591
+      "count": 17597
     },
     {
       "port": 8080,
-      "count": 15955
+      "count": 16050
     }
   ],
   "top_countries": [
     {
       "country": "US",
-      "count": 375782
+      "count": 377794
     },
     {
       "country": "BR",
-      "count": 259356
+      "count": 259372
     },
     {
       "country": "GB",
-      "count": 79952
+      "count": 80352
     },
     {
       "country": "DE",
-      "count": 62155
+      "count": 62599
     },
     {
       "country": "FR",
-      "count": 34022
+      "count": 34105
     },
     {
       "country": "NL",
-      "count": 32937
+      "count": 33121
     },
     {
       "country": "CN",
-      "count": 22470
+      "count": 22649
     },
     {
       "country": "CA",
-      "count": 17996
+      "count": 18114
     },
     {
       "country": "SG",
-      "count": 13127
+      "count": 13188
     },
     {
       "country": "RU",
-      "count": 12282
+      "count": 12299
     }
   ],
   "top_asns": [
@@ -118,7 +118,7 @@
     },
     {
       "asn": "Tencent Building, Kejizhongyi Avenue",
-      "count": 7437
+      "count": 7462
     },
     {
       "asn": "Alex Largman",
@@ -126,7 +126,7 @@
     },
     {
       "asn": "Amazon.com, Inc.",
-      "count": 6552
+      "count": 6584
     },
     {
       "asn": "Global Transit Systems LLC",
@@ -136,27 +136,27 @@
   "top_activity_types": [
     {
       "label": "https-scanning",
-      "count": 498636
+      "count": 499656
     },
     {
       "label": "reconnaissance",
-      "count": 476010
+      "count": 479772
     },
     {
       "label": "vnc-scanning",
-      "count": 124324
+      "count": 124800
     },
     {
       "label": "ssh-brute-force",
-      "count": 47569
+      "count": 47651
     },
     {
       "label": "database-scanning",
-      "count": 7624
+      "count": 7687
     },
     {
       "label": "adb-exploitation",
-      "count": 1466
+      "count": 1477
     }
   ]
 }
